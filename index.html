@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakhi Make-up Studio & Academy | Etah</title>
+<meta name="description" content="Sakhi Make-up Studio & Academy Etah - Bridal Makeup, HD Makeup, Party Makeup and Professional Makeup Academy. Book your appointment today.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --burgundy:#420d22;
+ --deep:#210811;
+ --gold:#d9b477;
+ --cream:#fff4e5;
+ --pink:#d98caa;
+ --white:#fff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:var(--deep);
+ color:var(--cream);
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+img{width:100%;display:block}
+section{padding:95px 7%}
+.gold{color:var(--gold)}
+.heading{
+ text-align:center;
+ margin-bottom:50px;
+}
+.heading small{
+ color:var(--pink);
+ letter-spacing:5px;
+}
+.heading h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(38px,6vw,65px);
+ color:var(--gold);
+ margin:12px 0;
+}
+.heading p{color:#d8c7c1}
+nav{
+ position:fixed;
+ top:0;left:0;width:100%;
+ z-index:1000;
+ padding:17px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:#210811dd;
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid #d9b47735;
+}
+.logo{
+ font-family:'Cormorant Garamond',serif;
+ font-size:27px;
+ color:var(--gold);
+ font-weight:700;
+}
+.logo span{display:block;font-size:10px;letter-spacing:4px;text-align:center}
+.navlinks{display:flex;gap:25px;align-items:center}
+.navlinks a{font-size:12px;transition:.3s}
+.navlinks a:hover{color:var(--gold)}
+.book{
+ background:linear-gradient(120deg,#b58b52,#f2d9a9);
+ color:#29101a!important;
+ padding:12px 20px;
+ border-radius:30px;
+ font-weight:600;
+}
+.menu{display:none;font-size:27px;color:var(--gold);cursor:pointer}
+
+/* HERO */
+.hero{
+ min-height:100vh;
+ padding:140px 8% 70px;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ align-items:center;
+ gap:35px;
+ position:relative;
+ overflow:hidden;
+ background:
+ radial-gradient(ellipse at 80% 45%,#7b2341 0%,transparent 50%),
+ linear-gradient(120deg,#210811,#4a1029);
+}
+.hero:before{
+ content:"";
+ position:absolute;
+ width:450px;height:450px;
+ border:1px solid #d9b47735;
+ border-radius:50%;
+ right:-100px;top:20%;
+ box-shadow:0 0 100px #d9b47715;
+}
+.hero-text{position:relative;z-index:2}
+.eyebrow{
+ color:var(--gold);
+ letter-spacing:5px;
+ font-size:12px;
+}
+.hero h1{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(55px,7vw,95px);
+ line-height:.98;
+ margin:25px 0;
+}
+.hero h1 span{color:var(--gold);font-style:italic}
+.hero-text p{
+ max-width:500px;
+ line-height:1.9;
+ color:#e6d3d1;
+ font-size:14px;
+}
+.hero-buttons{display:flex;gap:15px;flex-wrap:wrap;margin-top:32px}
+.btn{
+ display:inline-block;
+ padding:15px 27px;
+ border:1px solid var(--gold);
+ border-radius:40px;
+ color:var(--gold);
+ font-size:13px;
+ transition:.3s;
+}
+.btn.primary{background:var(--gold);color:#29101a}
+.btn:hover{transform:translateY(-5px);box-shadow:0 10px 30px #d9b47735}
+.hero-image{
+ position:relative;
+ max-width:450px;
+ width:100%;
+ margin:auto;
+ perspective:1000px;
+}
+.hero-image img{
+ height:590px;
+ object-fit:cover;
+ border-radius:220px 220px 25px 25px;
+ border:5px solid #d9b47780;
+ box-shadow:0 30px 90px #0009;
+ animation:float 5s ease-in-out infinite,zoom 9s ease-in-out infinite alternate;
+ transition:transform .3s;
+}
+@keyframes float{
+ 0%,100%{transform:translateY(0) rotateY(-5deg)}
+ 50%{transform:translateY(-18px) rotateY(5deg)}
+}
+@keyframes zoom{to{scale:1.055}}
+.hero-tag{
+ position:absolute;
+ bottom:30px;left:-45px;
+ background:var(--cream);
+ color:var(--burgundy);
+ padding:17px 24px;
+ border-radius:12px;
+ box-shadow:0 15px 40px #0008;
+ font-family:'Cormorant Garamond',serif;
+ font-size:23px;
+}
+
+/* INTRO */
+.intro{
+ background:var(--cream);
+ color:var(--burgundy);
+ text-align:center;
+ padding:45px 7%;
+}
+.intro h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:38px;
+ color:#70233e;
+}
+
+/* ABOUT */
+.about{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:65px;
+ align-items:center;
+}
+.about-img{position:relative}
+.about-img img{
+ height:520px;object-fit:cover;
+ border-radius:12px;
+ box-shadow:20px 20px 0 #d9b47735;
+}
+.about-content h2{
+ font-family:'Cormorant Garamond',serif;
+ font-size:60px;color:var(--gold);
+ margin:15px 0;
+}
+.about-content p{line-height:2;color:#dfc9ca;font-size:14px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.feature{border-left:2px solid var(--gold);padding:10px 15px}
+.feature b{color:var(--gold);display:block;margin-bottom:6px}
+
+/* SERVICES */
+.services{background:#fff4e508}
+.service-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+.service{
+ padding:35px 25px;
+ background:linear-gradient(145deg,#57152e,#2b0c18);
+ border:1px solid #d9b47745;
+ border-radius:18px;
+ transition:.5s;
+ transform-style:preserve-3d;
+}
+.service:hover{
+ transform:translateY(-12px) rotateX(5deg);
+ box-shadow:0 25px 50px #0007;
+ border-color:var(--gold);
+}
+.service .number{color:var(--gold);font-size:14px}
+.service h3{
+ font-family:'Cormorant Garamond',serif;
+ font-size:29px;margin:18px 0 10px;
+ color:var(--gold);
+}
+.service p{font-size:13px;line-height:1.9;color:#e2cbcf}
+
+/* SLIDER */
+.bridal-slider{
+ position:relative;
+ max-width:900px;
+ height:500px;
+ margin:auto;
+ overflow:hidden;
+ border-radius:20px;
+ border:1px solid #d9b47760;
+ box-shadow:0 20px 60px #0008;
+}
+.slide{
+ position:absolute;inset:0;
+ opacity:0;
+ transition:opacity 1s;
+}
+.slide.active{opacity:1}
+.slide img{
+ height:100%;object-fit:cover;
+ animation:slideZoom 7s ease-in-out infinite alternate;
+}
+@keyframes slideZoom{to{transform:scale(1.12)}}
+.slide-caption{
+ position:absolute;bottom:0;left:0;width:100%;
+ padding:40px 25px 25px;
+ background:linear-gradient(transparent,#17040d);
+}
+.slide-caption h3{
+ font:40px 'Cormorant Garamond',serif;
+ color:var(--gold);
+}
+.slider-dots{
+ display:flex;justify-content:center;gap:10px;margin-top:22px;
+}
+.dot{
+ width:10px;height:10px;
+ border-radius:50%;background:#80606b;cursor:pointer;
+}
+.dot.active{background:var(--gold);width:30px;border-radius:10px}
+
+/* GALLERY */
+.gallery-wrap{overflow:hidden}
+.gallery-track{
+ display:flex;gap:22px;
+ width:max-content;
+ animation:galleryMove 35s linear infinite;
+ padding:20px 0;
+}
+.gallery-track:hover{animation-play-state:paused}
+.gallery-card{
+ width:280px;height:370px;
+ border-radius:18px;
+ overflow:hidden;
+ border:1px solid #d9b47770;
+ perspective:800px;
+}
+.gallery-card img{
+ height:100%;object-fit:cover;
+ transition:transform .7s;
+}
+.gallery-card:hover img{
+ transform:scale(1.16) rotateY(8deg);
+}
+@keyframes galleryMove{
+ from{transform:translateX(0)}
+ to{transform:translateX(-50%)}
+}
+
+/* ACADEMY */
+.academy{
+ background:linear-gradient(120deg,#5a1834,#230a17);
+ text-align:center;
+}
+.academy h2{
+ font:55px 'Cormorant Garamond',serif;
+ color:var(--gold);margin-bottom:20px;
+}
+.academy p{
+ max-width:700px;margin:0 auto 30px;
+ line-height:2;color:#f0dce0;
+}
+
+/* REVIEWS */
+.review-grid{
+ display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.review{
+ padding:30px;
+ background:#fff4e50d;
+ border:1px solid #d9b47740;
+ border-radius:15px;
+}
+.stars{color:var(--gold);letter-spacing:4px}
+.review p{font-size:13px;line-height:2;margin:18px 0;color:#e4d1d3}
+.review b{color:var(--gold)}
+
+/* CONTACT */
+.contact-grid{
+ display:grid;grid-template-columns:1fr 1fr;gap:40px;
+}
+.contact-info h2{
+ font:55px 'Cormorant Garamond',serif;color:var(--gold);
+ margin:15px 0;
+}
+.contact-info p{line-height:2;color:#e1cbd0;margin:12px 0}
+.map iframe{
+ width:100%;height:400px;border:0;border-radius:15px;
+ filter:grayscale(.3);
+}
+.contact-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+
+/* FOOTER */
+footer{
+ padding:35px 7%;text-align:center;
+ background:#16050c;border-top:1px solid #d9b47745;
+ color:#bfa7ad;font-size:12px;
+}
+footer strong{color:var(--gold);font-size:23px;font-family:'Cormorant Garamond',serif}
+.whatsapp{
+ position:fixed;bottom:22px;right:22px;z-index:999;
+ background:#20c96a;color:white;
+ width:60px;height:60px;border-radius:50%;
+ display:grid;place-items:center;font-size:27px;
+ box-shadow:0 5px 25px #0008;
+ animation:pulse 2s infinite;
+}
+@keyframes pulse{
+ 50%{box-shadow:0 0 0 13px #20c96a20}
+}
+
+/* REVEAL */
+.reveal{
+ opacity:0;transform:translateY(45px);
+ transition:all .9s ease;
+}
+.reveal.show{opacity:1;transform:translateY(0)}
+
+@media(max-width:850px){
+ .hero{grid-template-columns:1fr;text-align:center;padding-top:140px}
+ .hero-text p{margin:auto}
+ .hero-buttons{justify-content:center}
+ .hero-image{max-width:340px;margin-top:40px}
+ .hero-image img{height:440px}
+ .hero-tag{left:-10px}
+ .about,.contact-grid{grid-template-columns:1fr}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .review-grid{grid-template-columns:1fr}
+ .about-content{text-align:center}
+ .features{text-align:left}
+}
+@media(max-width:600px){
+ section{padding:70px 6%}
+ .menu{display:block}
+ .navlinks{
+ display:none;position:absolute;top:72px;left:0;width:100%;
+ background:#210811;padding:25px;
+ flex-direction:column;
+ }
+ .navlinks.open{display:flex}
+ .hero h1{font-size:61px}
+ .hero-image img{height:410px}
+ .service-grid{grid-template-columns:1fr}
+ .bridal-slider{height:390px}
+ .gallery-card{width:230px;height:310px}
+ .about-img img{height:400px}
+ .about-content h2,.contact-info h2{font-size:45px}
+ .academy h2{font-size:42px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <a class="logo" href="#home">SAKHI <span>MAKEUP STUDIO</span></a>
+ <div class="menu" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</div>
+ <div class="navlinks">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#academy">Academy</a>
+  <a href="#contact" class="book">Book Appointment</a>
+ </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="hero-text">
+  <div class="eyebrow">✦ BEAUTY • ELEGANCE • LUXURY ✦</div>
+  <h1>Discover Your<br><span>Bridal Beauty</span></h1>
+  <p>
+   आपकी खूबसूरती को एक नया अंदाज़ देने के लिए स्वागत है
+   Sakhi Make-up Studio & Academy में।
+   Bridal Makeup से लेकर Party Makeup तक,
+   हर खास मौके को बनाएं और भी यादगार।
+  </p>
+  <div class="hero-buttons">
+   <a href="https://wa.me/919219871796?text=Hello%20Sakhi%2C%20I%20want%20to%20book%20an%20appointment" class="btn primary">Book Appointment ↗</a>
+   <a href="#gallery" class="btn">Explore Gallery</a>
+  </div>
+ </div>
+ <div class="hero-image" id="parallax">
+  <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=900" alt="Luxury beauty portrait">
+  <div class="hero-tag">Elegance Begins Here ✦</div>
+ </div>
+</section>
+
+<div class="intro">
+ <h2>✨ हर दुल्हन की खूबसूरती, एक नई कहानी ✨</h2>
+</div>
+
+<!-- ABOUT -->
+<section class="about reveal" id="about">
+ <div class="about-img">
+  <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=900" alt="Beauty studio portrait">
+ </div>
+ <div class="about-content">
+  <div class="eyebrow">ABOUT SAKHI STUDIO</div>
+  <h2>Beauty With A Touch Of Luxury</h2>
+  <p>
+   Sakhi Make-up Studio & Academy में हमारा उद्देश्य
+   आपकी प्राकृतिक सुंदरता को और निखारना है।
+   हर ग्राहक के लिए खास लुक, बेहतरीन फिनिश और
+   व्यक्तिगत देखभाल हमारी प्राथमिकता है।
+  </p>
+  <div class="features">
+   <div class="feature"><b>✦ Bridal Expert</b>शादी के लिए खास मेकअप</div>
+   <div class="feature"><b>✦ Premium Look</b>खूबसूरत और शानदार फिनिश</div>
+   <div class="feature"><b>✦ Professional</b>अनुभवी मेकअप सेवाएं</div>
+   <div class="feature"><b>✦ Academy</b>मेकअप ट्रेनिंग</div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services reveal" id="services">
+ <div class="heading">
+  <small>OUR SPECIALTIES</small>
+  <h2>Luxury Beauty Services</h2>
+  <p>हर खास मौके के लिए खूबसूरत अंदाज़</p>
+ </div>
+ <div class="service-grid">
+  <div class="service"><span class="number">01 / BRIDAL</span><h3>Bridal Makeup</h3><p>आपके सबसे खास दिन के लिए शानदार ब्राइडल मेकअप।</p></div>
+  <div class="service"><span class="number">02 / PARTY</span><h3>Party Makeup</h3><p>पार्टी और फंक्शन के लिए आकर्षक मेकअप लुक।</p></div>
+  <div class="service"><span class="number">03 / HD</span><h3>HD Makeup</h3><p>कैमरा-रेडी और खूबसूरत HD मेकअप।</p></div>
+  <div class="service"><span class="number">04 / HAIR</span><h3>Hair Styling</h3><p>आपके मेकअप के साथ परफेक्ट हेयर स्टाइल।</p></div>
+  <div class="service"><span class="number">05 / BEAUTY</span><h3>Facial & Beauty</h3><p>स्किन केयर और अन्य ब्यूटी सेवाएं।</p></div>
+  <div class="service"><span class="number">06 / TRAINING</span><h3>Makeup Academy</h3><p>मेकअप आर्टिस्ट बनने के लिए प्रोफेशनल ट्रेनिंग।</p></div>
+ </div>
+</section>
+
+<!-- AUTO BRIDAL SLIDER -->
+<section class="reveal">
+ <div class="heading">
+  <small>THE BRIDAL COLLECTION</small>
+  <h2>Bridal Dreams</h2>
+  <p>हर लुक में खूबसूरती की एक नई पहचान</p>
+ </div>
+ <div class="bridal-slider">
+  <div class="slide active">
+   <img src="https://images.unsplash.com/photo-1594465919760-441fe5908ab0?w=1200" alt="Bridal beauty">
+   <div class="slide-caption"><h3>Royal Bride</h3><p>A timeless bridal look</p></div>
+  </div>
+  <div class="slide">
+   <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=1200" alt="Luxury jewelry beauty">
+   <div class="slide-caption"><h3>Elegant Beauty</h3><p>Elegance in every detail</p></div>
+  </div>
+  <div class="slide">
+   <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200" alt="Fashion portrait">
+   <div class="slide-caption"><h3>Glamour Look</h3><p>Made for your special day</p></div>
+  </div>
+ </div>
+ <div class="slider-dots">
+  <span class="dot active" onclick="showSlide(0)"></span>
+  <span class="dot" onclick="showSlide(1)"></span>
+  <span class="dot" onclick="showSlide(2)"></span>
+ </div>
+</section>
+
+<!-- MOVING GALLERY -->
+<section id="gallery" class="reveal">
+ <div class="heading">
+  <small>OUR BEAUTY WORLD</small>
+  <h2>Photo Gallery</h2>
+  <p>Explore beauty, style and elegance</p>
+ </div>
+ <div class="gallery-wrap">
+  <div class="gallery-track">
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Beauty portrait"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700" alt="Makeup inspiration"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=700" alt="Beauty style"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700" alt="Fashion look"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700" alt="Fashion portrait"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700" alt="Jewelry inspiration"></div>
+   <!-- Duplicate images for continuous movement -->
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700" alt="Beauty portrait"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=700" alt="Makeup inspiration"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=700" alt="Beauty style"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700" alt="Fashion look"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700" alt="Fashion portrait"></div>
+   <div class="gallery-card"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=700" alt="Jewelry inspiration"></div>
+  </div>
+ </div>
+</section>
+
+<!-- ACADEMY -->
+<section class="academy reveal" id="academy">
+ <div class="eyebrow">LEARN • CREATE • GLOW</div>
+ <h2>Become A Professional Makeup Artist</h2>
+ <p>
+  क्या आप भी मेकअप की दुनिया में अपना करियर बनाना चाहती हैं?
+  Sakhi Make-up Studio & Academy में प्रशिक्षण संबंधी जानकारी
+  और उपलब्ध कोर्स के लिए संपर्क करें।
+ </p>
+ <a class="btn primary" href="https://wa.me/919219871796?text=Hello%2C%20I%20want%20to%20know%20about%20makeup%20courses">Enquire About Courses</a>
+</section>
+
+<!-- REVIEWS -->
+<section class="reveal">
+ <div class="heading">
+  <small>HAPPY CLIENTS</small>
+  <h2>Customer Love</h2>
+  <p>ग्राहकों के अनुभव</p>
+ </div>
+ <div class="review-grid">
+  <div class="review">
+   <div class="stars">★★★★★</div>
+   <p>"मेकअप बहुत अच्छा था और व्यवहार भी बहुत अच्छा रहा। मैं अपने मेकअप से बहुत खुश हूं।"</p>
+   <b>Alka Chauhan</b>
+  </div>
+  <div class="review">
+   <div class="stars">★★★★★</div>
+   <p>"शादी का मेकअप बहुत सुंदर हुआ। परिवार के सभी लोगों को लुक बहुत पसंद आया।"</p>
+   <b>Vedprakash Upadhyay</b>
+  </div>
+  <div class="review">
+   <div class="stars">★★★★☆</div>
+   <p>"स्टाफ बहुत सहयोगी है। मेकअप और हेयर स्टाइल दोनों अच्छे रहे।"</p>
+   <b>Pallavi Pahari</b>
+  </div>
+ </div>
+ <p style="text-align:center;margin-top:25px;color:#d9b477">Listed Google rating: 4.6 / 5 · 70 reviews</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-grid reveal" id="contact">
+ <div class="contact-info">
+  <div class="eyebrow">VISIT OUR STUDIO</div>
+  <h2>Let's Make You Beautiful</h2>
+  <p>✦ <b>Studio:</b> Sakhi Make-up Studio & Academy</p>
+  <p>✦ <b>Phone:</b> +91 92198 71796</p>
+  <p>✦ <b>Address:</b> Railway Rd, Aruna Nagar, Shanti Nagar, Etah, Uttar Pradesh 207001</p>
+  <p>✦ <b>Timings:</b> Please call to confirm availability.</p>
+  <div class="contact-buttons">
+   <a class="btn primary" href="https://wa.me/919219871796?text=Hello%20Sakhi%20Studio%2C%20I%20want%20to%20book%20an%20appointment">WhatsApp Booking</a>
+   <a class="btn" href="tel:+919219871796">Call Now</a>
+   <a class="btn" href="https://maps.app.goo.gl/2jEmJVrZpjwRQ34v7?g_st=aw" target="_blank">Get Directions ↗</a>
+  </div>
+ </div>
+ <div class="map">
+  <iframe loading="lazy" src="https://maps.google.com/maps?q=Railway%20Road%2C%20Aruna%20Nagar%2C%20Shanti%20Nagar%2C%20Etah%2C%20Uttar%20Pradesh%20207001&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+ </div>
+</section>
+
+<footer>
+ <strong>SAKHI MAKE-UP STUDIO & ACADEMY</strong>
+ <p>Beauty • Elegance • Luxury</p>
+ <p style="margin-top:12px">© 2026 Sakhi Make-up Studio & Academy. All Rights Reserved.</p>
+ <p>Designed with ♡</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919219871796?text=Hello%20Sakhi%20Studio" target="_blank" aria-label="WhatsApp">☏</a>
+
+<script>
+// Automatic bridal slider
+let current=0;
+const slides=document.querySelectorAll('.slide');
+const dots=document.querySelectorAll('.dot');
+
+function showSlide(n){
+ current=n;
+ slides.forEach((s,i)=>s.classList.toggle('active',i===n));
+ dots.forEach((d,i)=>d.classList.toggle('active',i===n));
+}
+setInterval(()=>showSlide((current+1)%slides.length),5000);
+
+// Scroll reveal
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+  }
+ });
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// 3D parallax hero movement
+const hero=document.querySelector('.hero');
+const photo=document.querySelector('.hero-image');
+
+hero.addEventListener('mousemove',e=>{
+ if(window.innerWidth<700)return;
+ const x=(e.clientX/window.innerWidth-.5)*18;
+ const y=(e.clientY/window.innerHeight-.5)*18;
+ photo.style.transform=`translate(${x}px,${y}px) rotateY(${-x/2}deg) rotateX(${y/2}deg)`;
+});
+
+hero.addEventListener('mouseleave',()=>{
+ photo.style.transform='translate(0,0)';
+});
+
+// Touch movement
+let touchStart=0;
+const slider=document.querySelector('.bridal-slider');
+slider.addEventListener('touchstart',e=>{
+ touchStart=e.touches[0].clientX;
+},{passive:true});
+
+slider.addEventListener('touchend',e=>{
+ let diff=e.changedTouches[0].clientX-touchStart;
+ if(Math.abs(diff)>40){
+  showSlide((current+(diff<0?1:slides.length-1))%slides.length);
+ }
+},{passive:true});
+
+// Mobile menu closes after clicking
+document.querySelectorAll('.navlinks a').forEach(a=>{
+ a.addEventListener('click',()=>{
+  document.querySelector('.navlinks').classList.remove('open');
+ });
+});
+</script>
+</body>
+</html>
